@@ -1,0 +1,118 @@
+/* 공통 레이아웃 스타일 */
+#wrap {
+    width: 100%;
+    min-width: 1600px;
+}
+
+#header,
+#visual,
+#content,
+#footer {
+    width: 100%;
+}
+
+
+.inner {
+    width: 1440px;
+    position: relative;
+    margin: auto;
+    box-sizing: border-box;
+}
+
+#header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    padding: 64px; 
+}
+#header .inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#header h1 {}
+#header .nav {
+    margin-left: -100px;
+}
+#header .nav .gnb {
+    display: flex;
+    gap: 64px;
+}
+#header .nav .gnb li {
+   
+}
+#header .nav .gnb li a {
+    font-size: 20px;
+    color: #F4F4F4;
+    font-weight: 600;
+    display: block;
+    position: relative;
+}
+
+#header .nav .gnb li a::after {
+   content: '';
+   width: 100%;
+   height: 2px;
+   position: absolute;
+   background: #DA2128;
+   left: 0;
+   bottom: 0;
+   transition: 0.3s;
+   transform: scaleX(0);
+  
+}
+#header .nav .gnb li:hover a::after {
+    
+   transform: scaleX(1);
+}
+#header .menu {
+    cursor: pointer;
+    display: flex;
+    gap: 53px;
+}
+#header .menu i {
+    font-size: 25px;
+    color: #F4F4F4;
+   
+}
+
+
+
+#footer {
+    width: 100%;
+    background: #181718;
+    padding: 96px 0;
+}
+#footer .inner {
+    width: 1440px;
+    position: relative;
+}
+#footer h2 {
+    border-bottom: 1px solid #8f9092;
+    margin-bottom: 32px;
+    padding-bottom: 32px;
+}
+#footer h2 img {
+}
+#footer p {
+    color: #8f9092;
+    font-size: 16px;
+    font-weight: 600;
+
+    font-size: 16px;
+    font-weight: 600;
+}
+#footer .site {
+    display: flex;
+    position: absolute;
+    top: 0;
+    right: 0;
+    gap: 42px;
+}
+#footer .site a {
+    color: #8f9092;
+    font-size: 16px;
+    font-weight: 600;
+}

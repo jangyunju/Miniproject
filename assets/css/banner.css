@@ -1,0 +1,54 @@
+#visual {
+    height: 1000px;
+    
+}
+
+.main-banner {
+     
+}
+.main-banner .swiper-slide {
+   position: relative;
+}
+.main-banner .swiper-slide .text-box {
+    /* width: 867px; */
+    position: absolute;
+    left: 300px;
+    bottom: 270px;
+    z-index: 2;
+}
+.main-banner .text-box h2 {
+    color: #f4f4f4;
+    font-size: 80px;
+    font-weight: 700;
+    text-shadow: 0 10px 10px rgba(0, 0, 0, 0.25);
+}
+.main-banner .text-box p {
+    width: 488px;
+    color: #f4f4f4;
+    font-size: 24px;
+    font-weight: 600;
+    text-shadow: 0 10px 10px rgba(0, 0, 0, 0.25);
+
+}
+
+.main-banner .swiper-slide .img {
+}
+.main-banner,
+.swiper-pagination {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 64px;
+    gap: 8px;
+}
+.main-banner .swiper-pagination-bullet {
+    width: 15px;
+    height: 15px;
+    background: #dcdddd;
+    opacity: 0.9;
+    transition: 0.5s;
+}
+.main-banner .swiper-pagination-bullet-active {
+    width: 15px;
+    height: 15px;
+    background: #da2128;
+}
